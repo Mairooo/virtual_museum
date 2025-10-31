@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aframe/0.7.1/aframe.min.js"></script>
+  <script src="https://unpkg.com/aframe-environment-component@1.1.0/dist/aframe-environment-component.min.js"></script>
+  <script src="https://cdn.rawgit.com/donmccurdy/aframe-physics-system/v4.0.1/dist/aframe-physics-system.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/aframevr/aframe-obj-loader/dist/aframe-obj-loader.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a-scene physics="debug: false">
+    
+    <a-assets>
+      <img id="painting1" src="/assets/04_Pigeon's Egg Head.jpg" />
+      <img id="painting2" src="/assets/flower-of-the-fields-1845.jpg" />
+      <img id="painting3" src="/assets/the-annunciation.jpg!Large.jpg" />
+      <img id="painting4" src="/assets/the-cyclops.jpg!Large.jpg" />
+      <img id="painting5" src="/assets/reading-1884(1).jpg!Large.jpg" />
+      <img id="painting6" src="/assets/portrait-of-a-young-woman.jpg!Large.jpg" />
+      <img id="painting7" src="/assets/anxiety-1894.jpg!Large.jpg" />
+      <img id="woodTexture" src="/assets/marbre-clair-jaune-chaud-1500-300-museumtextures.com-1310131931.jpg" />
+      <a-asset-item id="artemisfoutain" src="/assets/artemisfountain-low.OBJ"></a-asset-item>
+      <img id="pillarTexture" src="/assets/corten-iron-694-rect_big.jpg" />
+    </a-assets>
+
+    <!-- La Lumière dessus -->
+    <a-light type="point" position="0 10 5" intensity="1"></a-light>
+
+    <!-- position cam -->
+    <a-camera position="0 2 0" look-controls="true">
+      <a-cursor color="white"></a-cursor>
+    </a-camera>
+
+    <!-- Les tableaux -->
+    <a-box position="0 6.6 -14.9" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="0 1.4 -14.9" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="-2.1 4 -14.9" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="2.1 4 -14.9" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="0 4 -14.9" depth="0.2" height="5.4" width="4" material="src: #painting1;"></a-box>
+
+
+    <a-box position="-15 6.6 -4" rotation="0 90 0" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="-15 1.4 -4" rotation="0 90 0" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="-15 4 -2" rotation="0 90 0" depth="0.3" height="5" width="0.2" color="#895129"></a-box> 
+    <a-box position="-15 4 -6" rotation="0 90 0" depth="0.3" height="5" width="0.2" color="#895129"></a-box> 
+    <a-box position="-15 4 -4" rotation="0 90 0" depth="0.2" height="5" width="4" material="src: #painting7;"></a-box> 
+    <a-text id="info-painting-7" position="-14 4 -6" rotation="0 90 0" color="#000" visible="false"></a-text> 
+
+
+    <a-box position="-15 6.6 4" rotation="0 90 0" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="-15 1.4 4" rotation="0 90 0" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="-15 4 2" rotation="0 90 0" depth="0.3" height="5" width="0.2" color="#895129"></a-box> 
+    <a-box position="-15 4 6" rotation="0 90 0" depth="0.3" height="5" width="0.2" color="#895129"></a-box> 
+    <a-box position="-15 4 4" rotation="0 90 0" depth="0.2" height="5" width="4" material="src: #painting2;"></a-box> 
+    <a-box position="15 6.6 2" rotation="0 -90 0" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="15 1.4 2" rotation="0 -90 0" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="15 4 -0.1" rotation="0 -90 0" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="15 4 4.1" rotation="0 -90 0" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="15 4 2" rotation="0 -90 0" depth="0.2" height="5.4" width="4" material="src: #painting3;"></a-box> 
+
+    <a-box position="15 6.6 -10" rotation="0 -90 0" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="15 1.4 -10" rotation="0 -90 0" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="15 4 -12" rotation="0 -90 0" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="15 4 -8" rotation="0 -90 0" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="15 4 -10" rotation="0 -90 0" depth="0.2" height="5.4" width="4" material="src: #painting6;"></a-box> 
+
+    <a-text id="info-painting-6" position="14 4 -7.9" rotation="0 -90 0" color="#000" visible="false"></a-text> 
+
+    <a-box position="10 6.6 -14.9" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="10 1.4 -14.9" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="7.9 4 -14.9" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="12.1 4 -14.9" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="10 4 -14.9" depth="0.2" height="5.4" width="4" material="src: #painting4;"></a-box> 
+
+    <a-text id="info-painting-4" position="12 4 -14" color="#000" visible="false" value="Titre : Painting 4 \nAuteur : Nom de l'artiste \nAnnée : 202X"></a-text>
+
+    <a-box position="-10 6.6 -14.9" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="-10 1.4 -14.9" depth="0.3" height="0.2" width="4.2" color="#895129"></a-box> 
+    <a-box position="-7.9 4 -14.9" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="-12.1 4 -14.9" depth="0.3" height="5.4" width="0.2" color="#895129"></a-box> 
+    <a-box position="-10 4 -14.9" depth="0.2" height="5.4" width="4" material="src: #painting5;"></a-box> 
+
+    <a-text id="info-painting-5" position="-7.4 4 -14" color="#000" visible="false" value="Titre : Painting 4 \nAuteur : Nom de l'artiste \nAnnée : 202X"></a-text>
+
+    <a-text id="info-painting" position="2 4 -14.5" color="#000" visible="false"></a-text>
+    <a-text id="info-painting-1" position="-14 4 2" rotation="0 90 0" color="#000" visible="false"></a-text> 
+    <a-text id="info-painting-2" position="14 4 4" rotation="0 -90 0" color="#000" visible="false"></a-text> 
+
+    <a-text value="Appuyez sur la touche 'E' pour afficher les informations sur les oeuvres." position="2 4w -10" color="#000" width="10"></a-text>
+
+    <!-- Banc au centre -->
+    <a-box position="0 1 0" width="10" height="0.3" depth="1" color="#895129"></a-box> 
+    <a-cylinder position="-1.5 0.5 0" height="0.5" radius="0.2" color="#895129"></a-cylinder> 
+    <a-cylinder position="1.5 0.5 0" height="0.5" radius="0.2" color="#895129"></a-cylinder> 
+
+    <!-- les Piliers -->
+    <a-cylinder position="-10 5 -10" height="10" radius="0.5" color="#D1D1D1" material="src: #pillarTexture; repeat: 2 5; side: double"></a-cylinder>
+    <a-cylinder position="-10 5 10" height="10" radius="0.5" color="#D1D1D1" material="src: #pillarTexture; repeat: 2 5; side: double"></a-cylinder>
+    <a-cylinder position="10 5 -10" height="10" radius="0.5" color="#D1D1D1" material="src: #pillarTexture; repeat: 2 5; side: double"></a-cylinder>
+    <a-cylinder position="10 5 10" height="10" radius="0.5" color="#D1D1D1" material="src: #pillarTexture; repeat: 2 5; side: double"></a-cylinder>
+
+    <!-- Sol de la pièce -->
+    <a-plane position="0 0 0" rotation="-90 0 0" width="50" height="30" material="src: #woodTexture"></a-plane>
+
+    <!-- Murs, plafond et le reste pièce -->
+    <a-box position="0 5 -15" depth="0.1" height="10" width="30" color="#FFFAF0"></a-box>
+    <a-plane position="10 5 12" rotation="0 180 0" width="100" height="10" color="lightblue" opacity="0.3" transparent="true"></a-plane>
+    <a-box position="-15 5 0" rotation="0 90 0" depth="0.1" height="10" width="30" color="#FFFAF0"></a-box>
+    <a-box position="15 5 0" rotation="0 90 0" depth="0.1" height="10" width="30" color="#FFFAF0"></a-box>
+    <a-plane position="0 10 0" rotation="90 0 0" width="50" height="30" color="#F5F5F5"></a-plane>
+
+    <!-- Statue -->
+    <a-entity 
+      position="0 -5 10" 
+      rotation="-90 0 0" 
+      scale="0.2 0.2 0.2" 
+      obj-model="obj: #artemisfoutain; mtl: #artemisfoutain-mtl">
+    </a-entity>
+
+    <a-plane position="0 0.1 0" rotation="-90 0 0" width="20" height="10"
+    material="src: #tapisTexture; repeat: 10 5; side: double"></a-plane>
+
+    <a-assets>
+      <img id="tapisTexture" src="assets/343.jpg" />
+    </a-assets>
+
+    <a-text id="info-statue" position="4 4 10" rotation="0 180 0" color="#000" visible="false"></a-text>
+
+    <a-sky color="#A6C8FF"></a-sky>
+
+     <!-- dehors -->
+     <a-plane position="0 -1 16" rotation="-90 0 0" width="50" height="50" color="#9ACD32"></a-plane> 
+
+
+  </a-scene>
+
+  <script src="script.js"></script>
+</body>
+</html>
